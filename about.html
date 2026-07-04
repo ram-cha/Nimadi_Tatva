@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Nimadi Tatva</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="logo">Nimadi Tatva</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="benefits.html">Benefits</a></li>
+                <li><a href="shop.html">Shop</a></li>
+            </ul>
+        </nav>
+        <a href="shop.html" class="btn-primary nav-btn">Shop Now</a>
+    </header>
+
+    <div style="height: 150px; background-color: var(--dark-brown);"></div>
+
+    <div class="content-box">
+        
+       <section id="about" class="process" style="background-color: transparent;">
+            <h2 class="hidden">The Heritage of Sanawad</h2>
+            <p class="hidden" style="max-width: 800px; margin: 0 auto 2rem auto;">Rooted in the heart of Sanawad, Nimadi Tatva is more than just a brand; it is a tribute to the rich agricultural heritage of the Nimar region. We partner directly with local farmers to bring you ghee that is untouched by machines and chemicals.</p>
+            
+            <div class="split-section hidden" style="margin-top: 3rem; background: transparent;">
+                <div class="split-content">
+                    <h3 style="color: var(--gold); margin-bottom: 10px;">Our Sacred Malvi Cows</h3>
+                    <p>We exclusively source milk from the indigenous Malvi breed, native to the Malwa and Nimar plateaus. These free-roaming cows graze on natural, pesticide-free pastures. Their A2 milk is naturally thicker, sweeter, and far more nutritious than regular commercial milk.</p>
+                </div>
+            </div>
+
+            <h2 class="hidden" style="margin-top: 4rem;">The Authentic 5-Step Bilona Process</h2>
+            <div class="process-grid">
+                <div class="process-card hidden" style="transition-delay: 100ms;">
+                    <h3>1. Fresh Milking</h3>
+                    <p>Milk is ethically sourced early in the morning, ensuring the calves get their share first.</p>
+                </div>
+                <div class="process-card hidden" style="transition-delay: 200ms;">
+                    <h3>2. Slow Boiling</h3>
+                    <p>The milk is gently boiled over a traditional mud *chulha* using cow dung cakes, imparting an earthy aroma.</p>
+                </div>
+                <div class="process-card hidden" style="transition-delay: 300ms;">
+                    <h3>3. Curd Culturing</h3>
+                    <p>A natural starter culture is added to the warm milk, letting it ferment overnight into rich, probiotic curd (*Dahi*).</p>
+                </div>
+                <div class="process-card hidden" style="transition-delay: 400ms;">
+                    <h3>4. Hand-Churning</h3>
+                    <p>Before dawn, artisans use a wooden *Bilona* to churn the curd back and forth, separating the pure *Makkhan* (butter).</p>
+                </div>
+                <div class="process-card hidden" style="transition-delay: 500ms;">
+                    <h3>5. Golden Simmer</h3>
+                    <p>The butter is melted on a low flame until the milk solids separate, leaving behind pure, liquid gold.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr style="border: 0; height: 1px; background: #eee; width: 80%; margin: 0 auto;">
+
+        <section id="benefits" class="split-section">
+            <div class="split-content hidden">
+                <h2>The Golden Benefits</h2>
+                <p>Our A2 Desi Ghee is packed with essential nutrients, promoting better digestion, boosting immunity, and providing a rich source of healthy fats.</p>
+                <ul class="benefits-list">
+                    <li>Rich in Omega-3 and Omega-9</li>
+                    <li>Boosts immunity and digestion</li>
+                    <li>Perfect for high-heat cooking</li>
+                </ul>
+            </div>
+            <div class="split-image hidden" style="transition-delay: 200ms;">
+                <img src="images/benefits.jpg" alt="Health Benefits" class="zoomable">
+            </div>
+        </section>
+
+    </div> <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>NIMADI TATVA</h3>
+                <p>Authentic A2 Desi Ghee from Sanawad</p>
+            </div>
+            <div class="footer-credits">
+                <p><strong>Producer:</strong> Paras Dogaya</p>
+                <p><strong>Lead Web Developer:</strong> Veer Patel</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nimadi Tatva. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="zoomed-img">
+    </div>
+
+    <div id="ai-ball" class="ai-ball">
+        <svg class="ai-icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM17 11H7V9H17V11ZM14 14H7V12H14V14ZM17 8H7V6H17V8Z"/>
+        </svg>
+    </div>
+    
+    <div id="ai-chat-window" class="ai-chat-window hide-chat">
+        <div class="ai-header">
+            Nimadi Support AI
+            <button id="close-chat" class="close-btn">×</button>
+        </div>
+        <div class="ai-body" id="ai-body">
+            <div class="ai-message">Hello! Ask me anything about Nimadi Tatva or our pure A2 Ghee.</div>
+        </div>
+        <div class="ai-input-area">
+            <input type="text" id="ai-input" placeholder="Type your question...">
+            <button id="ai-send">→</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

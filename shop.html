@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Nimadi Tatva</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="logo">Nimadi Tatva</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="benefits.html">Benefits</a></li>
+                <li><a href="shop.html" style="color: var(--gold);">Shop</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div style="height: 150px; background-color: var(--dark-brown);"></div>
+
+    <div class="content-box">
+
+        <section id="products" class="products" style="background-color: transparent;">
+            <h2 class="hidden">Choose Your Size</h2>
+            
+            <div class="tab-container hidden">
+                <button class="tab-btn active" onclick="openTab(event, 'tab-500')">500ml Jar</button>
+                <button class="tab-btn" onclick="openTab(event, 'tab-350')">350ml Jar</button>
+            </div>
+
+            <div id="tab-500" class="tab-content active hidden">
+                <div class="product-card">
+                    <img src="images/product.jpg" alt="500ml Ghee" class="product-image zoomable">
+                    <h3>A2 Desi Cow Ghee (500ml)</h3>
+                    <p>Our standard size. Perfect for daily cooking and family meals.</p>
+                    <span class="price">₹649</span>
+                    <button class="btn-secondary buy-btn" data-link="https://www.amazon.in/dp/B0FYMVC9RN/ref=twister_B0G19FB9GY?_encoding=UTF8&th=1">Buy 500ml Now</button>
+                </div>
+            </div>
+
+            <div id="tab-350" class="tab-content hidden">
+                <div class="product-card">
+                    <img src="images/product.jpg" alt="350ml Ghee" class="product-image zoomable">
+                    <h3>A2 Desi Cow Ghee (350ml)</h3>
+                    <p>A compact size. Great for tasting or gifting to loved ones.</p>
+                    <span class="price">₹449</span>
+                    <button class="btn-secondary buy-btn" data-link="https://www.amazon.in/Nimadi-Tatva-Hand-Churned-Grass-Fed-Traditional/dp/B0FYN5FL22/ref=sr_1_5?dib=eyJ2IjoiMSJ9.hW3OqQiUlfaT5iI3g1SQf-XkkITdLEcZR9_TzCCb-ewKa0DuVDgd9aaerAXoOdP4.T-yMZUGP06_oNQftyi4laTynYvRNIE7z_npdF8Rr_Hg&dib_tag=se&keywords=nimadi%2Btatva&qid=1776251237&sr=8-5&th=1">Buy 350ml Now</button>
+                </div>
+            </div>
+        </section>
+
+        <hr style="border: 0; height: 1px; background: #eee; width: 80%; margin: 0 auto;">
+
+        <section id="certificate" class="certificate-section" style="background-color: transparent;">
+            <div class="hidden">
+                <h2>Certified Purity</h2>
+                <p>Tested and trusted. Click to view our authenticity certificate.</p>
+                <img src="images/certificate.jpg" alt="Quality Certificate" class="cert-image zoomable">
+            </div>
+        </section>
+
+        <section id="ending" class="split-section" style="background-color: transparent;">
+            <div class="split-content hidden text-left">
+                <h2>A Taste of Tradition</h2>
+                <p>Thank you for choosing Nimadi Tatva. Every jar you purchase supports traditional farming methods and local artisans in the Nimar region. We hope our ghee brings health and happiness to your family's table.</p>
+            </div>
+            <div class="split-image hidden" style="transition-delay: 200ms;">
+                <img src="images/ending.jpg" alt="Thank you" class="zoomable">
+            </div>
+        </section>
+        <hr style="border: 0; height: 1px; background: #eee; width: 80%; margin: 0 auto;">
+
+        <section id="faq" class="split-section" style="background-color: transparent;">
+            <div class="split-content hidden text-left" style="max-width: 100%;">
+                <h2 style="text-align: center;">Frequently Asked Questions</h2>
+                
+                <div style="margin-top: 2rem;">
+                    <h3 style="color: var(--dark-brown);">Why is Bilona Ghee more expensive than regular store-bought ghee?</h3>
+                    <p style="margin-bottom: 1.5rem;">Regular ghee is made mechanically from leftover cream. The Bilona method is extremely labor-intensive. It requires converting whole milk to curd, hand-churning it, and extracting the butter. It takes approximately <strong>25 to 30 liters of pure A2 milk</strong> to produce just 1 kilogram of our Bilona ghee.</p>
+
+                    <h3 style="color: var(--dark-brown);">Does the ghee need to be refrigerated?</h3>
+                    <p style="margin-bottom: 1.5rem;">No! Pure Desi ghee is shelf-stable and does not spoil easily. Keep it in a cool, dark place away from direct sunlight, and always use a clean, dry spoon. It easily lasts 9-12 months at room temperature.</p>
+
+                    <h3 style="color: var(--dark-brown);">Is this suitable for people with lactose intolerance?</h3>
+                    <p>Yes. The culturing process (making curd) and the final simmering process remove almost all lactose and casein, making pure ghee safe for most people with dairy sensitivities.</p>
+                </div>
+            </div>
+        </section>
+
+    </div> <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>NIMADI TATVA</h3>
+                <p>Authentic A2 Desi Ghee from Sanawad</p>
+            </div>
+            <div class="footer-credits">
+                <p><strong>Producer:</strong> Paras Dogaya</p>
+                <p><strong>Lead Web Developer:</strong> Veer Patel</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nimadi Tatva. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="zoomed-img">
+    </div>
+
+    <div id="amazon-modal" class="modal">
+        <div class="modal-content">
+            <div class="spinner"></div>
+            <h3>Securing Your Checkout...</h3>
+            <p>Transferring you to our Amazon partner gateway for secure payment and guaranteed fast delivery.</p>
+        </div>
+    </div>
+
+    <div id="ai-ball" class="ai-ball">
+        <svg class="ai-icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM17 11H7V9H17V11ZM14 14H7V12H14V14ZM17 8H7V6H17V8Z"/>
+        </svg>
+    </div>
+    
+    <div id="ai-chat-window" class="ai-chat-window hide-chat">
+        <div class="ai-header">
+            Nimadi Support AI
+            <button id="close-chat" class="close-btn">×</button>
+        </div>
+        <div class="ai-body" id="ai-body">
+            <div class="ai-message">Hello! Ask me anything about Nimadi Tatva or our pure A2 Ghee.</div>
+        </div>
+        <div class="ai-input-area">
+            <input type="text" id="ai-input" placeholder="Type your question...">
+            <button id="ai-send">→</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
